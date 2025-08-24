@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seu Maraca | Loja</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+  <!-- NAVBAR: sem logomarca para seguir o PDF com apenas os itens do menu -->
+  <nav class="navbar navbar-expand-lg fixed-top py-1">
+    <div class="container maxw-1200 position-relative">
+        
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Logo centralizada -->
+      <a class="navbar-brand d-none d-lg-block" href="#home" aria-label="Seu Maraca">
+        <img src="img/Frame_3.png" alt="Seu Maraca" style="height:56px; display:block;" />
+      </a>
+      <div class="collapse navbar-collapse d-none d-lg-flex">
+        <ul class="navbar-nav align-items-xxl-end d-flex justify-content-end gap-3 margem" >
+          <li class="nav-item"><a class="nav-link" href="#home">HOME</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#colecoes" id="colecoesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">COLEÇÕES</a>
+            <ul class="dropdown-menu" aria-labelledby="colecoesDropdown">
+              <li><a class="dropdown-item" href="#colecoes">Ciranda do Maluco</a></li>
+              <li><a class="dropdown-item" href="#colecoes">Cinemas</a></li>
+              <li><a class="dropdown-item" href="#colecoes">Lia de Itamaracá</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#categorias" id="categoriasDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">CATEGORIAS</a>
+            <ul class="dropdown-menu" aria-labelledby="categoriasDropdown">
+              <li><a class="dropdown-item" href="#categorias">Camisa</a></li>
+              <li><a class="dropdown-item" href="#categorias">Kimono</a></li>
+              <li><a class="dropdown-item" href="#categorias">Moda infantil</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#mais">MAIS</a></li>
+        </ul>
+        <button class="btn lupa">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+                <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+            </svg>
+        </button>
+        <button class="btn lupa">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-bag" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+            </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME (topo simples conforme PDF) -->
+  <main id="home" class="pt-5">
+    <!-- BANNER PRINCIPAL (preenchimento de faixa inteira) -->
+    <section id="banner-principal" class="banner-principal w-100" style="background-image:url('https://acdn-us.mitiendanube.com/stores/002/930/700/themes/rio/1-slide-1690391913942-4044086311-e3b1ce226288f41898e0fe19a564f6d91690391922-1920-1920.webp?1791066780');">
+      <div class="container maxw-1200 d-flex align-items-center" style="height:320px;">
+        <!-- espaço para conteúdo do banner -->
+      </div>
+    </section>
+    <div class="linha-separa"></div>
+
+    <!-- LANÇAMENTOS -->
+    <section id="lancamentos" class="py-5 bg-white">
+      <div class="container maxw-1200">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h2 class="section-title h1 mb-0"><span class="title-band">Lançamentos</span></h2>
+          <a href="#mais" class="btn btn-outline-dark btn-veja-mais fundo-verde">Veja mais</a>
+        </div>
+        <div class="row g-4">
+          <!-- 8 cards + 1 extra para preencher grade como no PDF -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <article class="card-produto h-100">
+              <span class="badge-novo">NOVO</span>
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/seu-maraca-cannibal-351-b2e2f3579954fe541816951486536328-1024-1024.webp" alt="Camisa Mestres Populares"/>
+              <div class="p-3">
+                <p class="mb-1 fw-semibold">Camisa Periferias <br></p>
+                <div class="preço">R$199,90</div>
+                <div class="parcelas">12x de R$19,72</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <article class="card-produto h-100">
+              <span class="badge-novo">NOVO</span>
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/copia-de-seu-maraca-cannibal-49-cd0f42ee1cf5fd43a517134711862473-1024-1024.webp" alt="Camisa Mestres Populares"/>
+              <div class="p-3">
+                <p class="mb-1 fw-semibold">Camisa Janelas de Olinda <br></p>
+                <div class="preço">R$199,90</div>
+                <div class="parcelas">12x de R$19,72</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <article class="card-produto h-100">
+              <span class="badge-novo">NOVO</span>
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/fa26f4cf-b634-40a6-a343-8f2d6c79fa0e-761ee1022ecf51316717278152570120-1024-1024.webp" alt="Camisa Mestres Populares"/>
+              <div class="p-3">
+                <p class="mb-1 fw-semibold">Camisa Cinemas <br></p>
+                <div class="preço">R$209,90</div>
+                <div class="parcelas">12x de R$20,71</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <article class="card-produto h-100">
+              <span class="badge-novo">NOVO</span>
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/017d03e3-4271-4b62-a6be-d1a107470e0a-87f06312435925053417150353708586-1024-1024.webp" alt="Camisa Mestres Populares"/>
+              <div class="p-3">
+                <p class="mb-1 fw-semibold">Camisa Desde menina, Lia <br></p>
+                <div class="preço">R$199,90</div>
+                <div class="parcelas">12x de R$19,72</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <article class="card-produto h-100">
+                <span class="badge-novo">NOVO</span>
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/img_0405-747c09452f002bd8c517214764106856-1024-1024.webp" alt="Camisa Mestres Populares"/>
+              <div class="p-3">
+                <p class="mb-1 fw-semibold">Kimono Assombrações do Recife <br></p>
+                <div class="preço">R$199,90</div>
+                <div class="parcelas">12x de R$19,72</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <article class="card-produto h-100">
+                <span class="badge-novo">NOVO</span>
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/c6552938-50cb-4f88-aef3-9d471162265e-24ea35a13e5e3238eb17348920666612-1024-1024.webp" alt="Camisa Mestres Populares"/>
+              <div class="p-3">
+                <p class="mb-1 fw-semibold">Camisa Infantil Assombrações do Recife <br></p>
+                <div class="preço">R$149,90</div>
+                <div class="parcelas">12x de R$14,79</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <article class="card-produto h-100">
+                <span class="badge-novo">NOVO</span>
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/img_2053-2f31ba454a6eb403ec17391012294006-1024-1024.webp" alt="Camisa Mestres Populares"/>
+              <div class="p-3">
+                <p class="mb-1 fw-semibold">Kimono Carnavais <br></p>
+                <div class="preço">R$209,90</div>
+                <div class="parcelas">12x de R$20,71</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <article class="card-produto h-100">
+                <span class="badge-novo">NOVO</span>
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/img_3277-7d7d2b9edfdb7b186217475288784127-1024-1024.webp" alt="Camisa Mestres Populares"/>
+              <div class="p-3">
+                <p class="mb-1 fw-semibold">Camisa Bolo de Rolo <br></p>
+                <div class="preço">R$209,90</div>
+                <div class="parcelas">12x de R$20,71</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="linha-separa"></div>
+
+    <!-- COLEÇÕES -->
+    <section id="colecoes" class="py-5" style="background:#ffffff;">
+      <div class="container maxw-1200">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h2 class="section-title h1 mb-0"><span class="title-band">Coleções</span></h2>
+          <a href="#mais" class="btn btn-outline-dark btn-veja-mais fundo-verde">Veja mais</a>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/seu-maraca-cannibal-6921-298e97939143fcef5116890135745308-1024-1024.webp" alt="Vozes do Mangue"/>
+              <div class="p-3">
+                <p class="fw-bold mb-1">Ciranda de Maluco</p>
+                <div class="parcelas">Coleção especial</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/img_9967-16a7e77328daf991b017171448764505-1024-1024.webp" alt="Periferias"/>
+              <div class="p-3">
+                <p class="fw-bold mb-1">Cinemas</p>
+                <div class="parcelas">Coleção especial</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/a1c30a20-fed6-4c8f-8786-0c7ff2cfa0ac-c0a831ee27f44f1b8117150351106152-1024-1024.webp" alt="Mestres Populares"/>
+              <div class="p-3">
+                <p class="fw-bold mb-1">Lia de Itamaracá</p>
+                <div class="parcelas">Colab Limitada</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="linha-separa"></div>
+
+    <!-- MAIS VENDIDOS -->
+    <section id="mais-vendidos" class="py-5 bg-white">
+      <div class="container maxw-1200">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h2 class="section-title h1 mb-0"><span class="title-band">Mais vendidos</span></h2>
+          <a href="#mais" class="btn btn-outline-dark btn-veja-mais fundo-verde">Veja mais</a>
+        </div>
+        <div class="row g-4">
+          <div class="col-6 col-md-3">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/seu-maraca-cannibal-751-3bb952a6a10933736916890134499301-1024-1024.webp" alt="Camisa"/>
+              <div class="p-3">
+                <p class="mb-1 fw-bold">Camisa Mestres <br></p>
+                <div class="preço">R$199,90</div>
+                <div class="parcelas">12x de R$19,72</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-3">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/seu-maraca-cannibal-531-f90cf317b4dd6df0cd16903901136487-1024-1024.webp" alt="Camisa"/>
+              <div class="p-3">
+                <p class="mb-1 fw-bold">Camisa Vozes do Mangue <br></p>
+                <div class="preço">R$199,90</div>
+                <div class="parcelas">12x de R$19,72</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-3">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/img_0588-97e64f1cb8d7e0165b17269714396990-1024-1024.webp" alt="Camisa"/>
+              <div class="p-3">
+                <p class="mb-1 fw-bold">Camisa Mangue <br></p>
+                <div class="preço">R$209,90</div>
+                <div class="parcelas">12x de R$20,71</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-3">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/img_1330-e09905bccc3cf8d54717367666470062-1024-1024.webp" alt="Camisa"/>
+              <div class="p-3">
+                <p class="mb-1 fw-bold">Camisa AFROG <br></p>
+                <div class="preço">R$209,90</div>
+                <div class="parcelas">12x de R$20,71</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="linha-separa"></div>
+
+    <!-- CATEGORIAS -->
+    <section id="categorias" class="py-5 bg-white">
+      <div class="container maxw-1200">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h2 class="section-title h1 mb-0"><span class="title-band">Categorias</span></h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/copia-de-seu-maraca-cannibal-49-cd0f42ee1cf5fd43a517134711862473-1024-1024.webp" alt="Camisa"/>
+              <div class="p-3">
+                <p class="fw-bold mb-1">Camisa</p>
+                <div class="parcelas">Tamanhos P ao XXL</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/img_9344-3134b20daf9b3874da17141563701782-480-0.webp" alt="Kimono"/>
+              <div class="p-3">
+                <p class="fw-bold mb-1">Kimono</p>
+                <div class="parcelas">Modelagens leves</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card-produto h-100">
+              <img class="img-produto" src="https://acdn-us.mitiendanube.com/stores/002/930/700/products/c6552938-50cb-4f88-aef3-9d471162265e-24ea35a13e5e3238eb17348920666612-480-0.webp" alt="Moda infantil"/>
+              <div class="p-3">
+                <p class="fw-bold mb-1">Moda infantil</p>
+                <div class="parcelas">Conforto e cor</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIS / RODAPÉ (bloco sólido laranja) -->
+    <section id="mais" class="py-5 text-white">
+      <div class="container maxw-1200">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h2 class="section-title h1 mb-3 text-white">Mais Informações</h2>
+            <p>Fale com a gente, tire dúvidas sobre tamanhos e trocas, e acompanhe novidades.</p>
+            <div class="d-flex gap-2">
+              <a href="#home" class="btn btn-outline-light rounded-pill">Sobre</a>
+              <a href="#home" class="btn btn-outline-light rounded-pill">Contato</a>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="row">
+              <div class="col-6">
+                <h6 class="fw-bold">Atendimento Online</h6>
+                <ul class="list-unstyled small mb-0">
+                  <li>Seg-Sex, 9h-18h</li>
+                  <li>contato@seumaraca.com</li>
+                </ul>
+              </div>
+              <div class="col-6">
+                <h6 class="fw-bold">Institucional</h6>
+                <ul class="list-unstyled small mb-0">
+                  <li><a class="text-white" href="#colecoes">Coleções</a></li>
+                  <li><a class="text-white" href="#categorias">Categorias</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4" style="background:#ff904f; color:black;">
+    <div class="container maxw-1200 d-flex justify-content-between">
+      <span>Trabalho faculdade</span>
+      <a href="#home" class="text-black">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+
+  </script>
+</body>
+</html>
+

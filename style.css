@@ -1,0 +1,47 @@
+
+body{ font-family:"Montserrat", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color:#000000; background:#ffffff; }
+
+/* NAVBAR - barra sólida laranja, links brancos e sublinhado amarelo */
+.navbar{ --bs-navbar-padding-y:.7rem; background:#abc701!important; transition: box-shadow .3s ease; }
+.navbar.scrolled{ box-shadow:0 8px 24px rgba(0,0,0,.2); }
+.navbar .navbar-nav .nav-link{ color:#fff; font-weight:800; letter-spacing:.4px; position:relative; }
+.navbar .nav-link::after{ content:""; position:absolute; left:0; bottom:.35rem; height:3px; width:0; background:#fdc801; transition:width .22s ease; }
+.navbar .nav-link:hover::after, .navbar .nav-link:focus::after{ width:100%; }
+
+/* DROPDOWN - aparece no hover em desktop, com animação leve */
+.dropdown-menu{ --bs-dropdown-min-width:14rem; border-radius:.75rem; border:1px solid rgba(0,0,0,.06); box-shadow:0 18px 40px rgba(0,0,0,.1); opacity:0; transform:translateY(10px); display:block; visibility:hidden; transition: all .18s ease; }
+.dropdown.show .dropdown-menu, .dropdown:hover .dropdown-menu{ opacity:1; transform:none; visibility:visible; }
+.dropdown-item{ font-weight:600; }
+
+/* SEPARADORES AMARELOS de seção (faixas finas) */
+.linha-separa{ height:12px; background: #fdc801; }
+
+/* TÍTULOS DE SESSÃO */
+.section-title{ font-weight:800; letter-spacing:.3px; }
+.title-band{ background:none; padding:.25rem 0; display:inline-block; border-radius:.4rem; color:#469592; }
+
+/* CARDS DE PRODUTO */
+.card-produto{ border:1px solid rgba(0,0,0,.06); border-radius:1rem; overflow:hidden; background:#fff; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; position:relative; }
+.card-produto:hover{ transform:scale(1.04); box-shadow:0 24px 60px rgba(0,0,0,.16); border-color:transparent; }
+.img-produto{ aspect-ratio:1/1; object-fit:cover; width:100%; background:#eee; }
+.badge-novo{ position:absolute; top:.75rem; left:.75rem; background:#c6640a; color:#fff; font-weight:800; letter-spacing:.5px; border-radius:999px; padding:.35rem .6rem; font-size:.75rem; }
+
+.preço{ font-weight:normal; font-size:1.05rem; }
+.parcelas{ color:#444; font-size:.92rem; }
+
+.btn-veja-mais{ font-weight:800; border-radius:999px; padding:.7rem 1.1rem; border:2px solid #667601; }
+
+/* RODAPÉ LARANJA sólido */
+#mais{ background:#abc701; color:#fff; }
+#mais a.btn{ font-weight:800; }
+
+/* UTIL */
+.maxw-1200{ max-width:1200px; }
+/* banner top */
+.banner-principal{ background-size:cover; background-position:center; height:1000px; }
+/* ajustar espaço do navbar para não sobrepor conteúdo */
+.navbar{ padding-top:0.6rem; padding-bottom:0.6rem; }
+.margem{margin-left: 680px;}
+.lupa{color:white; margin-bottom: 4px; }
+.fundo-verde{background-color: #daef50;}
+    
